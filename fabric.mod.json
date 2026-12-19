@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "speed-menu-mod",
+  "version": "${version}",
+  "name": "Speed Menu Mod",
+  "description": "Draggable in-game menu with a 1x-100x movement speed slider.",
+  "authors": [
+    "Emel"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.speedmenu.SpeedMenuClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
